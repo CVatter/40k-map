@@ -4,8 +4,8 @@ GOALS
 -
 
 COMPLETED
--
--
+-"Fix info boxes appearing behind images" - Modified "image_element.js" file in the mouseenter and mouseleave functions and "styles.css" set .image-info z=1 -> z=1000
+-All novel images added for indomitus era
 -
 
 NEXT

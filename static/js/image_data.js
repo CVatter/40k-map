@@ -8,24 +8,24 @@ const imageLayout = [
     {
         id: "dark-imperium-1",
         connections: ["dark-imperium-2"],
-        x: 10000,
-        y: 2500,
+        x: 5500,
+        y: 3950,
         width: 500,
         height: 800
     },
     {
         id: "dark-imperium-2",
         connections: ["dark-imperium-3"],
-        x: 11000,
-        y: 2500,
+        x: 4500,
+        y: 3950,
         width: 500,
         height: 800
     },
     {
         id: "dark-imperium-3",
-        connections: [],
-        x: 12000,
-        y: 2500,
+        connections: ["great-work"],
+        x: 3500,
+        y: 3950,
         width: 500,
         height: 800
     },
@@ -73,6 +73,52 @@ const imageLayout = [
         width: 500,
         height: 800
     },
+
+    {
+        id: "iron-kingdom",
+        connections: ["martyrs-tomb"],
+        x: 1500,
+        y: 2800,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "martyrs-tomb",
+        connections: ["sea-of-souls"],
+        x: 2500,
+        y: 2800,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "sea-of-souls",
+        connections: ["indomitus"],
+        x: 3500,
+        y: 2800,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "hand-of-abaddon",
+        connections: ["master-of-the-maelstrom"],
+        x: 5500,
+        y: 2800,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "silent-king",
+        connections: ["dark-imperium-1"],
+        x: 6500,
+        y: 3950,
+        width: 500,
+        height: 800
+    },
+
     // ==========================================
     // VAULTS OF TERRA
     // ==========================================
@@ -136,6 +182,7 @@ const imageLayout = [
         width: 500,
         height: 800
     },
+
     {
         id: "lords-of-silence",
         connections: ["crusade-of-vengeance-1"],
@@ -144,6 +191,7 @@ const imageLayout = [
         width: 500,
         height: 800
     },
+
     {
         id: "knights-of-macragge",
         connections: ["void-king"],
@@ -152,6 +200,7 @@ const imageLayout = [
         width: 500,
         height: 800
     },
+
     {
         id: "void-king",
         connections: ["crusade-of-vengeance-2"],
@@ -161,6 +210,32 @@ const imageLayout = [
         height: 800
     },
 
+    {
+        id: "indomitus",
+        connections: ["hand-of-abaddon"],
+        x: 4500,
+        y: 2800,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "genefather",
+        connections: ["dev-of-baal"],
+        x: 1500,
+        y: 3950,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "dev-of-baal",
+        connections: ["THE-LION"],
+        x: 500,
+        y: 3950,
+        width: 500,
+        height: 800
+    },
 
     // ==========================================
     // CHARACTERS
@@ -174,6 +249,7 @@ const imageLayout = [
         width: 500,
         height: 800
     },
+
     {
         id: "heretic-saint",
         connections: ["crusade-of-vengeance-3"],
@@ -181,8 +257,34 @@ const imageLayout = [
         y: 1650,
         width: 500,
         height: 800
-    }
+    },
 
+    {
+        id: "master-of-the-maelstrom",
+        connections: ["silent-king"],
+        x: 6500,
+        y: 2800,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "great-work",
+        connections: ["genefather"],
+        x: 2500,
+        y: 3950,
+        width: 500,
+        height: 800
+    },
+
+    {
+        id: "THE-LION",
+        connections: [],
+        x: 500,
+        y: 5100,
+        width: 500,
+        height: 800
+    }
 ];
 
 
