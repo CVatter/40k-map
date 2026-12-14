@@ -1,0 +1,2 @@
+This folder contains the first 3 novels in the Dawn of Fire 9 book series. These books (1-3) have their own folder because they're
+collected in an omnibus and the other 6 novels will be converted when their respective omnibus' are released.

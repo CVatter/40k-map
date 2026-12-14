@@ -1,0 +1,14 @@
+GOALS
+-Add images to map (info will come later)
+-Fix info boxes appearing behind images
+-
+
+COMPLETED
+-
+-
+-
+
+NEXT
+-
+-
+-
