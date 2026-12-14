@@ -142,6 +142,7 @@ function generateImageElements() {
 
         // Show information box when hovering over image
         img.addEventListener("mouseenter", () => {
+            info.style.zIndex = "1000";
             clearTimeout(state.hideTimeout);
 
             // Hide previously active information box unless pinned
@@ -162,6 +163,7 @@ function generateImageElements() {
 
         // Handle leaving the image
         img.addEventListener("mouseleave", () => {
+            info.style.zIndex = "";
             state.overImage = false;
 
             if (!altHeld && !info.classList.contains("pinned")) {

@@ -82,7 +82,7 @@ body {
 /* Information boxes */
 .image-info {
     position: absolute;
-    z-index: 1;
+    z-index: 1000;
     display: none;
     width: 250px;
     padding: 35px 15px 15px;
