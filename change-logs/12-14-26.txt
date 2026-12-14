@@ -9,6 +9,10 @@ COMPLETED
 -
 
 NEXT
--
--
--
+-Build out main page
+    -needs to have an "era" selector
+-Revamp info pages and map
+    -Perhapse with margins on all sides, maybe vertical banners and a nav bar?
+    -Fix zoom
+-Website should follow pipeline
+    : "era seelctor" -> Map -> info pages
