@@ -1,5 +1,5 @@
 
-/* General styling */
+/* General Styling */
 * {
     margin: 0;
     padding: 0;
@@ -10,39 +10,39 @@ body {
     background-color: #333;
     color: white;
     font-family: Arial, sans-serif;
-    padding: 30px 50px;
+    min-height: 100vh;
 }
 
-/* Home button */
-.home-button {
-    display: inline-block;
-    padding: 10px 18px;
-    background: #444;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    margin-bottom: 30px;
-}
-
-.home-button:hover {
-    background: #555;
-}
-
-/* Page navigation */
+/* Navigation Bar */
 .page-navigation {
+    position: relative;
+    width: 100%;
+    height: 120px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    margin-bottom: 30px;
+    justify-content: space-between;
+    padding: 0 25px;
 }
 
-/* Previous and Next buttons */
-.image-navigation {
+/* Center Navigation Image */
+.nav-image {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 100px;
     display: flex;
-    gap: 12px;
+    align-items: center;
+    justify-content: center;
 }
 
-/* Shared button styling */
+.nav-image img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Navigation Buttons */
 .home-button {
     display: inline-block;
     padding: 10px 18px;
@@ -58,18 +58,40 @@ body {
     background: #555;
 }
 
-/* Disabled navigation buttons */
 .home-button.disabled {
     opacity: 0.35;
     cursor: not-allowed;
 }
 
-/* Main container */
-.info-container {
-    width: 100%;
+/* Previous and Next Navigation */
+.image-navigation {
+    display: flex;
+    gap: 12px;
+    align-items: center;
 }
 
-/* Top section */
+/* Main Page Layout */
+.page-layout {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr) 180px;
+    min-height: calc(100vh - 70px);
+}
+
+/* Sidebars */
+.side-bar {
+    width: 100%;
+    min-height: 100%;
+    background-color: #181818;
+}
+
+/* Main Information Container */
+.info-container {
+    min-width: 0;
+    width: 100%;
+    padding: 30px;
+}
+
+/* Top Section */
 .top-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -79,7 +101,7 @@ body {
     margin-bottom: 40px;
 }
 
-/* Basic information - Left side */
+/* Basic Information */
 .basic-info {
     min-width: 0;
     padding: 20px;
@@ -110,7 +132,7 @@ body {
     min-width: 130px;
 }
 
-/* Image - Right side */
+/* Main Image */
 .info-image {
     min-width: 0;
     display: flex;
@@ -126,34 +148,7 @@ body {
     box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
 }
 
-/* Image navigation */
-.image-navigation {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 15px;
-    flex-shrink: 0;
-}
-
-.image-navigation a,
-.image-navigation .disabled {
-    padding: 9px 16px;
-    background: #444;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    font-size: 14px;
-}
-
-.image-navigation a:hover {
-    background: #555;
-}
-
-.image-navigation .disabled {
-    opacity: 0.35;
-    cursor: not-allowed;
-}
-
-/* Purchase links */
+/* Purchase Sections */
 .purchase-section {
     margin-top: 35px;
 }
@@ -176,21 +171,21 @@ body {
     display: inline-block;
     padding: 12px 20px;
     background-color: #444;
-    color: white !important;
+    color: white;
     border: 1px solid #666;
     border-radius: 6px;
-    text-decoration: none !important;
+    text-decoration: none;
     font-size: 16px;
     transition: 0.2s ease;
 }
 
 .purchase-links a:hover {
-    color: #D4AF37 !important;
+    color: #D4AF37;
     background-color: #555;
     border-color: #D4AF37;
 }
 
-/* Detailed information */
+/* Detailed Information */
 .detailed-info {
     width: 100%;
     border-top: 1px solid #555;
@@ -209,12 +204,14 @@ body {
     margin-bottom: 20px;
 }
 
-/* Smaller screens */
-@media (max-width: 700px) {
-    body {
-        padding: 20px;
+/* Responsive Layout */
+@media (max-width: 900px) {
+    .page-layout {
+        grid-template-columns: 80px minmax(0, 1fr) 80px;
     }
+}
 
+@media (max-width: 700px) {
     .top-section {
         grid-template-columns: 1fr;
         gap: 25px;
@@ -225,18 +222,20 @@ body {
     }
 }
 
+@media (max-width: 600px) {
+    .page-layout {
+        grid-template-columns: 1fr;
+    }
 
-/* Additional Purchase */
-.purchase-links a {
-    color: white !important;
-    text-decoration: none !important;
-}
+    .side-bar {
+        display: none;
+    }
 
-.purchase-links a:visited {
-    color: white !important;
-}
+    .page-navigation {
+        padding: 0 12px;
+    }
 
-.purchase-links a:hover {
-    color: #D4AF37 !important;
-    text-decoration: none !important;
+    .info-container {
+        padding: 15px;
+    }
 }
